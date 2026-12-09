@@ -1,0 +1,33 @@
+# 제이포콤 미리보기(samsamgo/jpocom-preview) — 네이버 블로그 최근 글·썸네일을 하루 2번 갱신.
+# 12-09 겨울님 「메인 페이지 아래 부분에 최신 블로그 글들 있어야해」 → 빌드 없이 새 글 반영.
+# 원본: WK_teams/web/apps/jpocom-site/deploy/preview/.github/ (배포 스크립트가 저장소에 복사한다 — 저장소에서 직접 고치지 않는다)
+name: blog-sync
+on:
+  schedule:
+    - cron: '0 0,9 * * *'   # 한국 09시·18시 (UTC 00·09)
+  workflow_dispatch: {}       # 수동 실행
+permissions:
+  contents: write
+concurrency:
+  group: blog-sync
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: sharp 설치 (썸네일 webp 변환)
+        run: npm i --prefix .github/blog-sync --no-save --no-package-lock --no-audit --no-fund sharp@0.34.5
+      - name: RSS → blog.json·blog/*.webp
+        run: node .github/blog-sync/blog-sync.mjs --out .
+      - name: 바뀌었으면 커밋
+        run: |
+          git add blog.json blog
+          if git diff --cached --quiet; then echo "새 글 없음"; exit 0; fi
+          git -c user.name="blog-sync" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "블로그 최근 글 갱신 $(date -u +%FT%TZ)"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0; sleep 5; done
+          exit 1
