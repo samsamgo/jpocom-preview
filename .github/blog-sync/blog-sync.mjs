@@ -2,7 +2,7 @@
 // 12-09 겨울님 「메인 페이지 아래 부분에 최신 블로그 글들 있어야해」 → 눈 반려 고침: 사진 붙이고, 빌드 없이도 새 글 반영.
 // 쓰는 곳 두 군데(같은 파일):
 //   1) 사이트 빌드 전(package.json prebuild): node scripts/blog-sync.mjs            → public/blog.json·public/blog/
-//   2) 미리보기 저장소 GitHub Actions 하루 2번: node .github/blog-sync/blog-sync.mjs --out .  → 저장소 뿌리 blog.json·blog/
+//   2) (12-10 끔) 미리보기 저장소 Actions — 운영은 public/blog.php(업체 카페24)가 같은 규칙으로 갱신한다(우강 계정 분리).
 // 규칙: 네이버 그림 서버는 Referer 가 붙으면 403 이라 Referer 없이 받아 우리 쪽에 저장한다(12-09 확인: ?type=w2 = 743px 200, Referer 붙이면 403).
 //       못 받았거나 작은(흐릴) 그림은 그 글만 사진 없이 둔다 — 대체 그림·AI 생성 금지.
 //       RSS 를 못 읽으면 있던 blog.json 을 그대로 두고 0 으로 끝낸다(빌드·Actions 를 깨지 않게).
