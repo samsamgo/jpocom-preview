@@ -37,16 +37,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.jpocom.com/area/jeonju/</loc>
-    <lastmod>2026-12-10</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.jpocom.com/area/daejeon/</loc>
-    <lastmod>2026-12-10</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://www.jpocom.com/info/</loc>
     <lastmod>2026-12-10</lastmod>
     <priority>0.6</priority>
