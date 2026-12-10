@@ -14,6 +14,7 @@
 - 전주 본사: 전북 전주시 덕진구 안덕원로 51 3층·4층 — 담당 지역 전북 전 지역
 - 대전 본사: 대전시 서구 월평북로 85 3·4·5층 — 담당 지역 대전 전 지역 · 세종 · 충남 전 지역
 - 대표번호: 1599-5110 (24시간 상담 · 365일 출동), 휴대폰 010-9508-2113
+- 지점: 천안지점(2019.12.03 설립), 김포지점(2023.07.26 설립), 부천지점(2023.11.29 설립)
 - 블로그: https://blog.naver.com/jpocom02
 
 ## 서비스와 조건
@@ -32,8 +33,11 @@
 - [시공 현장](https://www.jpocom.com/cases/)
 - [A/S 접수 · 자주 묻는 질문](https://www.jpocom.com/support/)
 - [상담 신청](https://www.jpocom.com/contact/)
+- [전주 · 전북 CCTV 설치와 출동경비](https://www.jpocom.com/area/jeonju/)
+- [대전 · 세종 · 충남 CCTV 설치와 출동경비](https://www.jpocom.com/area/daejeon/)
 - [제이포콤 안내(회사 · 담당 지역 · 서비스 · 질문과 답)](https://www.jpocom.com/info/)
 
 ## 더 읽기
 - [회사 · 담당 지역 · 서비스 · 질문과 답 한 쪽 정리](https://www.jpocom.com/info/)
+- [회사 사실 · 지역 · 가격 · 질문과 답 전문](https://www.jpocom.com/llms-full.txt)
 - [사이트맵](https://www.jpocom.com/sitemap.xml)
