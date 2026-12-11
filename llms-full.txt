@@ -28,7 +28,7 @@
 - 부천지점: 2023.11.29 설립.
 
 ## 전주 · 전북 CCTV 설치와 출동경비
-https://v2.jpocom.com/area/jeonju/
+https://www.jpocom.com/area/jeonju/
 - 전주시: 완산구 · 덕진구
 - 시: 군산 · 익산 · 정읍 · 남원 · 김제
 - 군: 완주 · 진안 · 무주 · 장수 · 임실 · 순창 · 고창 · 부안
@@ -43,7 +43,7 @@ https://v2.jpocom.com/area/jeonju/
 네. 감지기가 경보를 보내면 제휴 업체를 거치지 않고 제이포콤 직원이 출동합니다. 24시간 365일입니다.
 
 ## 대전 · 세종 · 충남 CCTV 설치와 출동경비
-https://v2.jpocom.com/area/daejeon/
+https://www.jpocom.com/area/daejeon/
 - 대전: 동구 · 중구 · 서구 · 유성구 · 대덕구
 - 세종: 세종특별자치시 전 지역
 - 충남: 천안 · 공주 · 보령 · 아산 · 서산 · 논산 · 계룡 · 당진 · 금산 · 부여 · 서천 · 청양 · 홍성 · 예산 · 태안

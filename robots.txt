@@ -17,4 +17,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://v2.jpocom.com/sitemap.xml
+Sitemap: https://www.jpocom.com/sitemap.xml

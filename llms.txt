@@ -26,18 +26,18 @@
 - 다른 업체가 설치한 CCTV A/S: 출장비 7만원
 
 ## 쪽
-- [처음](https://v2.jpocom.com/)
-- [CCTV 설치](https://v2.jpocom.com/cctv/)
-- [출동경비 · 무인경비](https://v2.jpocom.com/security/)
-- [회사소개](https://v2.jpocom.com/about/)
-- [시공 현장](https://v2.jpocom.com/cases/)
-- [A/S 접수 · 자주 묻는 질문](https://v2.jpocom.com/support/)
-- [상담 신청](https://v2.jpocom.com/contact/)
-- [전주 · 전북 CCTV 설치와 출동경비](https://v2.jpocom.com/area/jeonju/)
-- [대전 · 세종 · 충남 CCTV 설치와 출동경비](https://v2.jpocom.com/area/daejeon/)
-- [제이포콤 안내(회사 · 담당 지역 · 서비스 · 질문과 답)](https://v2.jpocom.com/info/)
+- [처음](https://www.jpocom.com/)
+- [CCTV 설치](https://www.jpocom.com/cctv/)
+- [출동경비 · 무인경비](https://www.jpocom.com/security/)
+- [회사소개](https://www.jpocom.com/about/)
+- [시공 현장](https://www.jpocom.com/cases/)
+- [A/S 접수 · 자주 묻는 질문](https://www.jpocom.com/support/)
+- [상담 신청](https://www.jpocom.com/contact/)
+- [전주 · 전북 CCTV 설치와 출동경비](https://www.jpocom.com/area/jeonju/)
+- [대전 · 세종 · 충남 CCTV 설치와 출동경비](https://www.jpocom.com/area/daejeon/)
+- [제이포콤 안내(회사 · 담당 지역 · 서비스 · 질문과 답)](https://www.jpocom.com/info/)
 
 ## 더 읽기
-- [회사 · 담당 지역 · 서비스 · 질문과 답 한 쪽 정리](https://v2.jpocom.com/info/)
-- [회사 사실 · 지역 · 가격 · 질문과 답 전문](https://v2.jpocom.com/llms-full.txt)
-- [사이트맵](https://v2.jpocom.com/sitemap.xml)
+- [회사 · 담당 지역 · 서비스 · 질문과 답 한 쪽 정리](https://www.jpocom.com/info/)
+- [회사 사실 · 지역 · 가격 · 질문과 답 전문](https://www.jpocom.com/llms-full.txt)
+- [사이트맵](https://www.jpocom.com/sitemap.xml)
