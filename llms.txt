@@ -37,6 +37,8 @@
 - [처음](https://www.jpocom.com/)
 - [CCTV 설치](https://www.jpocom.com/cctv/)
 - [렌탈 · 구매 비교 계산기](https://www.jpocom.com/calc/)
+- [CCTV 렌탈과 구매 차이](https://www.jpocom.com/rental/)
+- [CCTV A/S 비용](https://www.jpocom.com/as-cost/)
 - [출동경비 · 무인경비](https://www.jpocom.com/security/)
 - [회사소개](https://www.jpocom.com/about/)
 - [시공 현장](https://www.jpocom.com/cases/)
