@@ -2,103 +2,118 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.jpocom.com/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>1.0</priority>
     <image:image><image:loc>https://www.jpocom.com/og.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.jpocom.com/cctv/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.jpocom.com/calc/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.jpocom.com/rental/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.jpocom.com/as-cost/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.jpocom.com/quote/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.jpocom.com/signboard/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.jpocom.com/footage/</loc>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.jpocom.com/security/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.jpocom.com/about/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.jpocom.com/cases/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.jpocom.com/support/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.jpocom.com/contact/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.jpocom.com/area/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.jpocom.com/area/jeonju/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.jpocom.com/area/daejeon/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.jpocom.com/industry/store-cctv/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.jpocom.com/industry/restaurant-cctv/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.jpocom.com/industry/clinic-cctv/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.jpocom.com/industry/academy-cctv/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.jpocom.com/industry/factory-cctv/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.jpocom.com/industry/cctv-cost/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.jpocom.com/info/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.6</priority>
   </url>
 </urlset>
